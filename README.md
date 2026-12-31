@@ -16,6 +16,33 @@ This repository is the **main project landing page**. The frontend and backend s
 
 The system brings together a React user interface and a Spring Boot REST API. Users can create and manage support tickets, categorize requests, assign tickets to support agents, update ticket status and priority, and collaborate through comments. Administrative screens provide CRUD operations for users, teams, and categories.
 
+## Application Screenshots
+
+The following screenshots show the current frontend implementation.
+
+<table>
+  <tr>
+    <td width="50%">
+      <strong>Tickets Dashboard</strong><br/>
+      <img src="screenshots/dashboard.webp" alt="Tickets dashboard showing ticket metrics, filters, ticket list, and pagination" width="100%"/>
+    </td>
+    <td width="50%">
+      <strong>Create New Ticket</strong><br/>
+      <img src="screenshots/create-ticket.webp" alt="Create new ticket form" width="100%"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <strong>Ticket Details and Comments</strong><br/>
+      <img src="screenshots/ticket-details.webp" alt="Ticket details page with status, agent assignment, and comments" width="100%"/>
+    </td>
+    <td width="50%">
+      <strong>Admin Panel</strong><br/>
+      <img src="screenshots/admin-panel.webp" alt="Admin panel for user, team, and category management" width="100%"/>
+    </td>
+  </tr>
+</table>
+
 ## Key Features
 
 ### Ticket Dashboard
